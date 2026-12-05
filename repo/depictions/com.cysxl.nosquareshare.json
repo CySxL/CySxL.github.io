@@ -1,0 +1,30 @@
+{
+ "minVersion": "0.1",
+ "class": "DepictionTabView",
+ "tabs": [
+  {
+   "tabname": "Details",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Force pinned chats be displayed first in LINE app's share sheet instead of irrelevant Openchats.\n\n* show pinned chats first, pinned OpenChats included.\n* keep unpinned OpenChats out of the grid, still in search.\n* show a chat in the last cell instead of More.\n* work when sharing from other apps & from a message in LINE.\n* 分享選單中釘選的聊天室排在最前面，未釘選的社群不再佔格子。"
+    }
+   ]
+  },
+  {
+   "tabname": "Changelog",
+   "class": "DepictionStackView",
+   "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "1.1.2"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "* show pinned chats first in LINE's share sheet, pinned OpenChats included.\n* keep unpinned OpenChats out of the grid, still in search.\n* show a chat in the last cell instead of More.\n* work when sharing from a message in LINE too.\n* support LINE 14.7."
+    }
+   ]
+  }
+ ]
+}

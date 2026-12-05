@@ -501,6 +501,53 @@ Icon: https://cysxl.github.io/icons/com.cysxl.morecomplications.png
 Name: MoreComplications
 SileoDepiction: https://cysxl.github.io/repo/depictions/com.cysxl.morecomplications.rootless.json
 
+Package: com.cysxl.nosquareshare
+Version: 1.1.2
+Architecture: iphoneos-arm64
+Maintainer: CySxL
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: debs/com.cysxl.nosquareshare_1.1.2_iphoneos-arm64.deb
+Size: 6746
+MD5sum: 7e148ceeb15dc0803645041f3a1f7dc6
+SHA1: 25a9d4c1fa35af53d5fb5d8238477cc4c2c35f17
+SHA256: 16ac4689779d113938ad5842d3267ab4cf5bb0019ddeb08bc0c35fac65afd561
+Section: Tweaks
+Description: Force pinned chats be displayed first in LINE app's share sheet instead of irrelevant Openchats.
+ * show pinned chats first, pinned OpenChats included.
+ * keep unpinned OpenChats out of the grid, still in search.
+ * show a chat in the last cell instead of More.
+ * work when sharing from other apps & from a message in LINE.
+ * 分享選單中釘選的聊天室排在最前面，未釘選的社群不再佔格子。
+ Rootless build, not yet tested.
+Author: CySxL
+Icon: https://cysxl.github.io/icons/com.cysxl.nosquareshare.png
+Name: NoSquareShare
+SileoDepiction: https://cysxl.github.io/repo/depictions/com.cysxl.nosquareshare.rootless.json
+
+Package: com.cysxl.nosquareshare
+Version: 1.1.2
+Architecture: iphoneos-arm64e
+Maintainer: CySxL
+Installed-Size: 172
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: debs/com.cysxl.nosquareshare_1.1.2_iphoneos-arm64e.deb
+Size: 6696
+MD5sum: 1966ebcea09d0e0435ada289270343d3
+SHA1: a1e15adec00cd9dc578f24f26974144082d304bf
+SHA256: 440d5e09431a518ec13095c6cc31bf96b4971f078e8d9bd27cb452f27ee0fbeb
+Section: Tweaks
+Description: Force pinned chats be displayed first in LINE app's share sheet instead of irrelevant Openchats.
+ * show pinned chats first, pinned OpenChats included.
+ * keep unpinned OpenChats out of the grid, still in search.
+ * show a chat in the last cell instead of More.
+ * work when sharing from other apps & from a message in LINE.
+ * 分享選單中釘選的聊天室排在最前面，未釘選的社群不再佔格子。
+Author: CySxL
+Icon: https://cysxl.github.io/icons/com.cysxl.nosquareshare.png
+Name: NoSquareShare
+SileoDepiction: https://cysxl.github.io/repo/depictions/com.cysxl.nosquareshare.json
+
 Package: com.cysxl.notimetowait
 Version: 1.0.7
 Architecture: iphoneos-arm64
