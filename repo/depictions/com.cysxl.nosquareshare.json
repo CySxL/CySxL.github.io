@@ -22,7 +22,7 @@
     },
     {
      "class": "DepictionMarkdownView",
-     "markdown": "* show pinned chats first in LINE's share sheet, pinned OpenChats included.\n* keep unpinned OpenChats out of the grid, still in search.\n* show a chat in the last cell instead of More.\n* work when sharing from a message in LINE too.\n* support LINE 14.7."
+     "markdown": "* show pinned chats first in LINE's share sheet, pinned OpenChats included.\n* keep unpinned OpenChats out of the grid, still in search.\n* show a chat in the last cell instead of More.\n* work when sharing from a message in LINE too.\n* support LINE 14.7 and 15.7.2."
     }
    ]
   }
