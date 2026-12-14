@@ -747,7 +747,7 @@ Name: SettingsWidgets
 SileoDepiction: https://cysxl.github.io/repo/depictions/com.cysxl.settingswidgets.rootless.json
 
 Package: com.cysxl.sexreborn
-Version: 2.5.9
+Version: 2.5.10
 Architecture: iphoneos-arm64e
 Maintainer: CySxL
 Installed-Size: 628
@@ -755,11 +755,11 @@ Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.qiop1379.swipeextenderx
 Breaks: com.cysxl.swipeselection (<< 3.2.10)
 Replaces: com.qiop1379.swipeextenderx
-Filename: debs/com.cysxl.sexreborn_2.5.9_iphoneos-arm64e.deb
-Size: 172892
-MD5sum: df3473baa2ccb23813976610d11ffaa7
-SHA1: af66519692f0520a8758f0cacc34a3e66ec54a1d
-SHA256: 08128f37ce2e76a133542da2b8964cb097001ad09886146c37a813104216be46
+Filename: debs/com.cysxl.sexreborn_2.5.10_iphoneos-arm64e.deb
+Size: 173078
+MD5sum: 4cbd8ae40dc3111ae3d71c8ef3ef6097
+SHA1: 1192cc77ebce29838f345423818ea619a6fdc2cf
+SHA256: ab107ea078cb3c2793a8a5f5eb1fdbfdd32e4a4d77dc138df8b26292bf833f10
 Section: Tweaks
 Description: A rewrite of SwipeExtenderX by qwertyuiop1379 and MiRO.
  Swipe gestures on every keyboard key.
@@ -778,7 +778,7 @@ Name: SEXReborn
 SileoDepiction: https://cysxl.github.io/repo/depictions/com.cysxl.sexreborn.json
 
 Package: com.cysxl.sexreborn
-Version: 2.5.9
+Version: 2.5.10
 Architecture: iphoneos-arm64
 Maintainer: CySxL
 Installed-Size: 1028
@@ -786,11 +786,11 @@ Depends: firmware (>= 15.0), mobilesubstrate
 Conflicts: com.qiop1379.swipeextenderx
 Breaks: com.cysxl.swipeselection (<< 3.2.10)
 Replaces: com.qiop1379.swipeextenderx
-Filename: debs/com.cysxl.sexreborn_2.5.9_iphoneos-arm64.deb
-Size: 211024
-MD5sum: 00b149be2a4bfd2d6d03fde49762f7d9
-SHA1: 33f00d771b6c0e89ef950d2fa095c87452931a5d
-SHA256: 8a808ba1c31d0d0e475ad641516a1119538a2c53a25fd6c488563607a3d7822f
+Filename: debs/com.cysxl.sexreborn_2.5.10_iphoneos-arm64.deb
+Size: 210734
+MD5sum: 8735b7bf60a88330afda437b20ac77ee
+SHA1: a406ab746d10ead7fa6b3e12b6f1b40a47701a0e
+SHA256: 6fc5f28d822975139fc486c2fc1edb1b32504a9cbad87172876de0fdbb247546
 Section: Tweaks
 Description: A rewrite of SwipeExtenderX by qwertyuiop1379 and MiRO.
  Swipe gestures on every keyboard key.

@@ -18,6 +18,14 @@
    "views": [
     {
      "class": "DepictionHeaderView",
+     "title": "2.5.10"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "* fix closing the color picker untouched turning a System color white."
+    },
+    {
+     "class": "DepictionHeaderView",
      "title": "2.5.9"
     },
     {

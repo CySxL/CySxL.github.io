@@ -1,3 +1,6 @@
+## 2.5.10
+* fix closing the color picker untouched turning a System color white.
+
 ## 2.5.9
 * fix an app freezing when a candidate is tapped while Delete is held with Delete on Touch Up.
 * update together with SwipeSelection 3.2.10.
