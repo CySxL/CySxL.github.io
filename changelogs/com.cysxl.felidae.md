@@ -1,3 +1,8 @@
+## 1.3.19
+* show slider values in full, and on iOS 26 too.
+* show the App Switcher and Zoom sliders only while their switch is on.
+* keep Custom Bottom Inset off in landscape on iPad.
+
 ## 1.3.17
 * add Short Swipe to Clear, Double Tap to Lock and Low Power Mode While Locked.
 * credit FastLock for the ideas.
