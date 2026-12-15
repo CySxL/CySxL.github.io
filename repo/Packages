@@ -270,16 +270,16 @@ Name: DaemonDisabler
 SileoDepiction: https://cysxl.github.io/repo/depictions/com.cysxl.daemondisabler.json
 
 Package: com.cysxl.felidae
-Version: 1.3.19
+Version: 1.3.20
 Architecture: iphoneos-arm64
 Maintainer: CySxL
 Installed-Size: 768
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
-Filename: debs/com.cysxl.felidae_1.3.19_iphoneos-arm64.deb
-Size: 94942
-MD5sum: 9d0809444c996f9c280fab1c1fb6c704
-SHA1: 46d680eeb889cf02a05db1de2ec923182fa4eb22
-SHA256: 8ceaf546a3f85f3a28cd2015ef9684f76b5d872fc63483d53735ded01e2ce4cd
+Filename: debs/com.cysxl.felidae_1.3.20_iphoneos-arm64.deb
+Size: 95630
+MD5sum: a47d2466fb8e33f256ddb4f9380078dc
+SHA1: d2c43fe5cc1e08f3e13837fc36cce4373bb43fba
+SHA256: 12ca92777b73a69f20061a6a8d2f32c7f0b055935e4e41865b06e50af5648dbe
 Section: Tweaks
 Description: Small SpringBoard, lockscreen, Control Center and Photos changes in one place.
  * hide Edit Home Screen, Share App & Remove App.
@@ -307,16 +307,16 @@ Name: Felidae
 SileoDepiction: https://cysxl.github.io/repo/depictions/com.cysxl.felidae.rootless.json
 
 Package: com.cysxl.felidae
-Version: 1.3.19
+Version: 1.3.20
 Architecture: iphoneos-arm64e
 Maintainer: CySxL
 Installed-Size: 768
 Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
-Filename: debs/com.cysxl.felidae_1.3.19_iphoneos-arm64e.deb
-Size: 93240
-MD5sum: dff5a271aeb0dd8a5c520dec9be4016c
-SHA1: 56692f82a903d75f85828d70399bdc3d32940876
-SHA256: ae21baa994aa3544ab5ad6113f9b32d940e45c1d85329ca47b1766b5f1a73f22
+Filename: debs/com.cysxl.felidae_1.3.20_iphoneos-arm64e.deb
+Size: 94270
+MD5sum: 15cda7deb6cce8ebfbe053b5dafc2b37
+SHA1: 61bcf24457428c039b66e783c9baba4c819aea19
+SHA256: 996ca22da8a9449669005742c693c41b945eccf659928c0dd6bbb86d4ff7689b
 Section: Tweaks
 Description: Small SpringBoard, lockscreen, Control Center and Photos changes in one place.
  * hide Edit Home Screen, Share App & Remove App.

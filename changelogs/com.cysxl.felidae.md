@@ -1,3 +1,6 @@
+## 1.3.20
+* add Unlimited Zoom for photos.
+
 ## 1.3.19
 * show slider values in full, and on iOS 26 too.
 * show the App Switcher and Zoom sliders only while their switch is on.

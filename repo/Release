@@ -7,14 +7,14 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Some coding practices, including original tweaks, rewritten and maintained forks.
 MD5Sum:
- 4a2949e0bbb156e473efd3139c9d0314 41775 Packages
- dd9fcc50189965cab1575841a9fce79a 9285 Packages.gz
- 91170792537661804a48f89647367e3e 9121 Packages.bz2
- 89e5b822c1129bc82e7eb8b7f595743c 8504 Packages.xz
- bcc9379ed285ba718dff4090d9323bd4 8708 Packages.zst
+ b51c8c412f884f74c1a3098c716326ba 41775 Packages
+ ae328768e03951d6c7590ef77ae8c8ee 9281 Packages.gz
+ b07b475d9f49c3e8a1cd8b4a4177cb8c 9112 Packages.bz2
+ d1f8cef1bdef1c640bd2ddbbb31437c4 8508 Packages.xz
+ 91f660c5e1f45aab015afeb9b6e02507 8700 Packages.zst
 SHA256:
- e1814d0f0de0bf905c896059cc195d9b8429b0ef888fed902cddd1fa0f7bcd06 41775 Packages
- 433070e355847c4168cea257e1f2d01dcd67e3b558ac382eb5803c2dc157e4cc 9285 Packages.gz
- a6c1650da71a59dfe1f7848a70927df1ff18713e638e3361d96259e85d2e5a0c 9121 Packages.bz2
- dd316ccce77cc3f5209632b8a5c3aef162d6db867f96a8c80eca446a49a80a26 8504 Packages.xz
- 4bac773ba55a69e2076bd1fc3370bfb8df9acdb3ae8da60f83be62c9bf816b59 8708 Packages.zst
+ cdb2527a2f679a224d64ad9e15ed30fad91990a0efa7bb1920d259c2a61a6d64 41775 Packages
+ 8fa7911c1cfff78c2682b6d2cffa6d4b6248682262e929033311babe2235859c 9281 Packages.gz
+ ccb6bdfa5aa54a7d87f686334f60b1c79e7ab713a78c412ea2c46f5caf3fb2c7 9112 Packages.bz2
+ 557fe08189d1d97cf24b2f7674819083ba428d0dde66db7a24394e778290b193 8508 Packages.xz
+ fdce5a338477c3bc4711b36311cbdf7f4ebff394f59aba1d724d73dde3f026a8 8700 Packages.zst
